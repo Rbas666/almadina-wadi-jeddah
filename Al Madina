@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المدينة - وادي جدة</title>
+<style>
+body{font-family:'Tajawal',sans-serif;background:#f4f4f4;margin:0;padding:0;color:#111;}
+.container{max-width:1000px;margin:20px auto;background:#fff;padding:20px;border:1px solid #ddd;}
+.header{display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid #b71c1c;padding-bottom:10px;margin-bottom:20px;}
+.logo{font-size:36px;font-weight:bold;color:#b71c1c;}
+.meta{font-size:14px;color:#555;text-align:left;}
+.headline{font-size:30px;font-weight:bold;margin:15px 0;}
+.subhead{font-size:16px;color:#555;margin-bottom:15px;}
+.article img{max-width:100%;border:1px solid #ddd;margin-bottom:10px;}
+.article p{margin-bottom:12px;text-align:justify;}
+.aside{background:#faf9f7;padding:12px;border:1px solid #eee;margin-top:20px;}
+.aside h3{margin-top:0;}
+.footer{border-top:1px solid #eee;margin-top:20px;padding-top:12px;font-size:13px;color:#666;display:flex;justify-content:space-between;}
+@media(max-width:900px){.header{flex-direction:column;align-items:flex-start}.meta{text-align:right;margin-top:10px;}}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="logo">المدينة - وادي جدة</div>
+    <div class="meta">
+      <div>بكين، الصين — 22 سبتمبر 2025</div>
+      <div>العدد 1254 — الصفحة 5</div>
+    </div>
+  </div>
+
+  <h1 class="headline">وادي جدة تنضم إلى المنظمة الدولية لمناطق الابتكار خلال المؤتمر الدولي الثاني والأربعين للـ IASP في بكين</h1>
+  <div class="subhead">خطوة تعزز مكانة وادي جدة على الساحة العالمية في مجال الابتكار</div>
+
+  <div class="article">
+    <img src="sample-image.jpg" alt="صورة الخبر">
+    <p>أعلنت شركة وادي جدة، الذراع الاستثماري لجامعة الملك عبدالعزيز، عن انضمامها إلى عضوية المنظمة الدولية لمناطق وواحات الابتكار (IASP)، وذلك خلال المؤتمر الدولي الثاني والأربعين للمنظمة، الذي انعقد في العاصمة الصينية بكين خلال الفترة من 16 إلى 19 سبتمبر 2025.</p>
+    <p>وقد تسلّم درع العضوية الدكتور ماجد بن كمال نور، مستشار الابتكار وريادة الأعمال في شركة وادي جدة، وذلك بالنيابة عن سعادة الرئيس التنفيذي الدكتور سطام لنجاوي، وبحضور نخبة من خبراء الابتكار ورواد الأعمال وممثلي مناطق الابتكار من مختلف أنحاء العالم.</p>
+    <p>وبهذه المناسبة، أعرب سعادة الرئيس التنفيذي لشركة وادي جدة، الدكتور سطام لنجاوي، عن اعتزازه بهذه الخطوة، قائلاً: "نفخر بانضمامنا إلى عضوية المنظمة الدولية لمناطق الابتكار، فهي تمثل محطة مهمة لتعزيز حضور وادي جدة على الساحة العالمية. هذه العضوية ستفتح أمامنا آفاقًا أوسع للتعاون الدولي وتبادل الخبرات مع الشركاء العالميين، بما يعزز مكانة وادي جدة كمركز إقليمي رائد للابتكار والمعرفة."</p>
+    <p>وتجسد هذه الخطوة التزام شركة وادي جدة بدعم منظومة الابتكار وريادة الأعمال محليًا وإقليميًا، والمضي قدمًا نحو تعزيز الاقتصاد المعرفي من خلال الشراكات العالمية الفاعلة، بما يسهم في تحقيق مستهدفات رؤية السعودية 2030 وبناء بيئة جاذبة للابتكار والاستثمار.</p>
+    <p>تعكس هذه الخطوة التزام وادي جدة ببناء منظومة ابتكار متكاملة تربط بين البحث العلمي والقطاع التجاري، وتسهم في تحويل المعرفة إلى مشاريع عملية ذات أثر اقتصادي واجتماعي ملموس. كما تعزز هذه العضوية جهود الشركة في توفير بيئة حاضنة للطلاب والخريجين ورواد الأعمال، وتمكينهم من الاستفادة من شبكات عالمية متخصصة، بما يفتح آفاقًا جديدة للتنمية الاقتصادية.</p>
+    <p>وتؤكد هذه العضوية مكانة وادي جدة كمنصة رائدة تربط جامعة الملك عبدالعزيز بمحيطها العالمي، وتعزز دورها في تحقيق مستهدفات رؤية السعودية 2030 عبر تنويع الاقتصاد، وتطوير قطاع ريادة الأعمال، وتمكين الشباب والشركات الناشئة من الانخراط في الاقتصاد المعرفي والمنافسة على المستويين الإقليمي والدولي.</p>
+    <p><strong>- انتهى -</strong></p>
+  </div>
+
+  <div class="aside">
+    <h3>أخبار ذات صلة</h3>
+    <ul style="list-style:none;padding:0;">
+      <li>• السعودية تعزز استثماراتها في الابتكار</li>
+      <li>• جامعة الملك عبدالعزيز تطلق مبادرة بحثية جديدة</li>
+      <li>• المؤتمر الدولي للابتكار يستقطب رواد أعمال عالميين</li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    <div>حقوق النشر © صحيفة المدينة 2025</div>
+    <div>للاستفسار: press@almadina.example</div>
+  </div>
+</div>
+</body>
+</html>
